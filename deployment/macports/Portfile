@@ -20,9 +20,9 @@ long_description    IMSProg is a free software suite for CH341A/CH347T/FT232H ba
                     program, and erase I2C, SPI, SPI NOR, MicroWire, and Dataflash EEPROM chips. \
                     Includes the main programmer GUI, chip database editor, and database update utility.
 
-checksums           rmd160  ceac29777c7c0ae3236c592d414809b640ab42f2 \
-                    sha256  8be3cc8775929944ddd3c4dc0b3111c3269dc894cc086c151ff2117e0450c984 \
-                    size    2299653
+checksums           rmd160  7d0724212d1d4d67e6f3e512432723882603d8ab \
+                    sha256  0f7e15303a8ef0a4f64201f707b8374dcd8f3be6bfd1c70d6f63423229a4e7fd \
+                    size    4920723
 
 depends_build-append \
                     path:bin/pkg-config:pkgconfig
