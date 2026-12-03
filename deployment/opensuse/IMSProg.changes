@@ -1,0 +1,81 @@
+-------------------------------------------------------------------
+Fri Sep 11 13:02:15 UTC 2026 - Mikhail Medvedev e-ink-reader@yandex.ru
+- Update to version 1.9.1
+  * Added: support for the FT232H v1.2 device
+  * Added: The chip delay database parameter used to adjust SPI and I2C bus speed
+
+-------------------------------------------------------------------
+Thu Jul 16 08:02:15 UTC 2026 - Mikhail Medvedev e-ink-reader@yandex.ru
+
+- Restore _service file with mode="manual" to comply with Factory policy.
+- Add conditional block for SourceLicense tag to support older RPM versions.
+
+-------------------------------------------------------------------
+Thu Jun 11 11:32:00 UTC 2026 - e-ink-reader@yandex.ru
+
+- Update to version 1.8.5:
+  * Fix: the first highlighted area in HexEdit was not being cleared.
+  * Fix: combobox Operations was not reset if chip type changed.
+  * Fix: program crashed if current chip is nothing and combobox Operation changed.
+  * Fix: Operations label showed for all chip types.
+  * Added: I2C 5v0 images on info form.
+  * Added: Support for I2C and SPI FeRAM chips:
+    MB85RC04, MB85RC16, MBRC64, MB85RC128, MB85RC256, MB85RC512, MB85RC1MT,
+    FM24C04A, FM24C16A, FM24C32A, FM24C64A, FM24C128, FM24C512,
+    FM24CL04A, FM24CL16A, FM24CL32A, FM24CL64A, MB85RS16N, MB85RD16LX, MB85RS64VY,
+    MB85RS64V, MB85RS128TY, MB85RS128B, MB85RS256TY, MB85RS256LYA, MB85RS256B,
+    MB85RS512TY, MB85RS512LY, MS85RS1MLY, MB85RS1MT, MB85RS2MTY, MB85RS2MLY,
+    MB85RS4MTY, MB85RS4MLY.
+
+-------------------------------------------------------------------
+Fri May 22 14:00:00 UTC 2026 - oberkut@vivaldi.net
+
+- Migrated build system to Qt6
+- Added IMSProg_database_update build support
+- Fixed Qt6 build issues on openSUSE Tumbleweed
+- Added GCC13 support for openSUSE Leap 15.x
+- Added Fedora 42/43 Qt6 compatibility fixes
+- Added Mageia 9 Qt6 compatibility fixes
+- Added manual Qt translation generation for Mageia
+- Disabled unsupported Qt translation macros on Mageia
+- Added OpenGL build dependencies
+- Added universal Qt5/Qt6 lrelease detection
+- Forced C++17 standard for Qt6 compatibility
+- Fixed GCC 15 build compatibility
+- Fixed segmentation fault in Qt6
+- Fixed incorrect interface display on macOS
+- Fixed write error to sector 0 in Windows
+- Fixed incorrect saving of database file in chip editor
+- Fixed erase operation for 93C66/76/86 chips
+- Fixed oversized fonts in Qt6
+- Added spare area support for NAND flash memory
+
+-------------------------------------------------------------------
+Wed Mar 18 12:00:00 UTC 2026 - oberkut@vivaldi.net
+
+- Fixed I2C read/write errors on CH347T v5.44
+- Fixed NOR/NAND bit errors on CH347 v1.1
+- Added programmer revision display
+- Added erase check function
+- Added fill code function
+
+-------------------------------------------------------------------
+Sat Feb 07 11:00:00 UTC 2026 - oberkut@vivaldi.net
+
+- Fixed incorrect HexEdit size on startup
+- Added saving of programmer type and window state
+
+-------------------------------------------------------------------
+Fri Jan 16 10:00:00 UTC 2026 - oberkut@vivaldi.net
+
+- Added Fedora and Mageia support
+- Fixed installation paths using RPM macros
+
+-------------------------------------------------------------------
+Tue Nov 25 09:00:00 UTC 2025 - oberkut@vivaldi.net
+
+- Fixed NAND Flash information form freeze
+- Added CH341A v1.7 images
+- Added programmer type menu
+- Added AT24CM02 support
+
