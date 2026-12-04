@@ -793,25 +793,26 @@ IMSProg_database_update/language/chipUpdater_ru_RU.qm    /usr/share/imsprog
 IMSProg_database_update/language/chipUpdater_de_DE.qm    /usr/share/imsprog
 IMSProg_database_update/language/chipUpdater_es_ES.qm    /usr/share/imsprog
 IMSProg_database_update/language/chipUpdater_zh_CN.qm    /usr/share/imsprog
+IMSProg_database_update/language/chipUpdater_zh_TW.qm    /usr/share/imsprog
 IMSProg_database_update/language/chipUpdater_uk_UA.qm    /usr/share/imsprog
 IMSProg_database_update/language/chipUpdater_hu_HU.qm    /usr/share/imsprog
 IMSProg_database_update/language/chipUpdater_pt_BR.qm    /usr/share/imsprog
 
-IMSProg_programmer/other/IMSProg.desktop                 /usr/share/applications
-IMSProg_programmer/other/IMSProg_editor.desktop          /usr/share/applications
-IMSProg_database_update/other/IMSProg_database_update.desktop /usr/share/applications
+IMSProg_programmer/other/io.github.bigbigmdm.imsprog.desktop /usr/share/applications
+IMSProg_editor/other/io.github.bigbigmdm.imsprog.editor.desktop /usr/share/applications
+IMSProg_database_update/other/io.github.bigbigmdm.imsprog.database_update.desktop /usr/share/applications
 
 IMSProg_editor/other/IMSProg_editor.1.gz                   /usr/share/man/man1
 IMSProg_programmer/other/IMSProg.1.gz                      /usr/share/man/man1
 IMSProg_database_update/other/IMSProg_database_update.1.gz /usr/share/man/man1
 
-IMSProg_programmer/img/IMSProg64.png                     /usr/share/pixmaps
-IMSProg_database_update/img/IMSProg_database_update.png  /usr/share/pixmaps
-img/chipEdit64.png                        /usr/share/pixmaps
+IMSProg_programmer/img/icons/{resolution}/io.github.bigbigmdm.imsprog.png /usr/share/icons/hicolor/${SIZE}/apps
+IMSProg_database_update/img/icons/io.github.bigbigmdm.imsprog.database_update.png /usr/share/icons/hicolor/${SIZE}/apps
+IMSProg_editor/img/icons/io.github.bigbigmdm.imsprog.editor.png /usr/share/icons/hicolor/${SIZE}/apps
 
-IMSProg_programmer/other/other/io.github.bigbigmdm.imsprog.metainfo.xml /usr/share/metainfo
-IMSProg_editor/other/other/io.github.bigbigmdm.imsprog_editor.metainfo.xml /usr/share/metainfo
-IMSProg_database_update/other/io.github.bigbigmdm.imsprog_database_update.metainfo.xml /usr/share/metainfo
+IMSProg_programmer/other/io.github.bigbigmdm.imsprog.metainfo.xml /usr/share/metainfo
+IMSProg_editor/other/io.github.bigbigmdm.imsprog.editor.metainfo.xml /usr/share/metainfo
+IMSProg_database_update/other/io.github.bigbigmdm.imsprog.database_update.metainfo.xml /usr/share/metainfo
 
 ```
 ## Chip database format
@@ -923,10 +924,10 @@ Anyone can add or improve a translation by making a pull request.
 Translations files are located in: [IMSProg_programmer/language/](https://github.com/bigbigmdm/IMSProg/tree/main/IMSProg_programmer/language) and [IMSProg_editor/language/](https://github.com/bigbigmdm/IMSProg/tree/main/IMSProg_editor/language)
 and [IMSProg_database_update/language/](https://github.com/bigbigmdm/IMSProg/tree/main/IMSProg_database_update/language)
 
-You can also add translation to the desktop files ([IMSProg.desktop](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_programmer/other/IMSProg.desktop),
- [IMSProg_database_update.desktop](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_programmer/other/IMSProg_database_update.desktop),
-  [IMSProg_editor.desktop](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_editor/other/IMSProg_editor.desktop)),
+You can also add translation to the desktop files ([io.github.bigbigmdm.imsprog.desktop](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_programmer/other/io.github.bigbigmdm.imsprog.desktop),
+ [io.github.bigbigmdm.imsprog.database_update.desktop](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_programmer/other/io.github.bigbigmdm.imsprog.database_update.desktop),
+  [io.github.bigbigmdm.imsprog.editor.desktop](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_editor/other/io.github.bigbigmdm.imsprog.editor.desktop),
 
- and to the appstream metadata files ([io.github.bigbigmdm.imsprog_editor.metainfo.xml](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_editor/other/io.github.bigbigmdm.imsprog_editor.metainfo.xml),
+ and to the appstream metadata files ([io.github.bigbigmdm.imsprog_editor.metainfo.xml](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_editor/other/io.github.bigbigmdm.imsprog.editor.metainfo.xml),
 [io.github.bigbigmdm.imsprog_database_update.metainfo.xml](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_programmer/other/io.github.bigbigmdm.imsprog_database_update.metainfo.xml),
 [io.github.bigbigmdm.imsprog.metainfo.xml](https://github.com/bigbigmdm/IMSProg/blob/main/IMSProg_programmer/other/io.github.bigbigmdm.imsprog.metainfo.xml)).
