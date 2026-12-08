@@ -275,7 +275,21 @@ else()
     install(FILES ${QM_FILES} DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/imsprog")
 
     install(FILES "${CMAKE_CURRENT_SOURCE_DIR}/other/IMSProg.1.gz" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/man/man1")
-    install(FILES "${CMAKE_CURRENT_SOURCE_DIR}/other/index.html" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/doc/imsprog/html")
+
+    set(IMSPROG_HTML_DOC "${CMAKE_CURRENT_SOURCE_DIR}/other/index.html")
+    find_program(PANDOC_EXECUTABLE pandoc)
+    if(PANDOC_EXECUTABLE)
+        set(IMSPROG_HTML_DOC "${CMAKE_CURRENT_BINARY_DIR}/index.html")
+        add_custom_command(
+            OUTPUT "${IMSPROG_HTML_DOC}"
+            COMMAND "${PANDOC_EXECUTABLE}" -s --metadata pagetitle=IMSProg README.md -o "${IMSPROG_HTML_DOC}"
+            WORKING_DIRECTORY "${PROJECT_ROOT}"
+            DEPENDS "${PROJECT_ROOT}/README.md"
+            VERBATIM
+        )
+        add_custom_target(imsprog_readme_html ALL DEPENDS "${IMSPROG_HTML_DOC}")
+    endif()
+    install(FILES "${IMSPROG_HTML_DOC}" DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/doc/imsprog/html")
     
     install(DIRECTORY "${PROJECT_ROOT}/img/"
             DESTINATION "${CMAKE_INSTALL_DATAROOTDIR}/doc/imsprog/html")
