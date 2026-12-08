@@ -94,13 +94,12 @@ int initFt232h(void)
 
 void closeFt232h(void)
 {
-    // Проверяем, существует ли активный USB-хэндл
+    // Check if an active USB handle exists
     if (ftdi.usb_dev != NULL) {
-        ftdi_usb_reset(&ftdi);
         ftdi_usb_close(&ftdi);
     }
 
-    //ftdi_deinit(&ftdi);
+    ftdi_deinit(&ftdi);
 }
 
 int ft232hGetDescriptor(uint8_t *buf)
