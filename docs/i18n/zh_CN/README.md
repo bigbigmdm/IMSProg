@@ -36,7 +36,7 @@ IMSProg 是一组工具的集合：
 
 ![CH341A EEPROM programmer](../docs/i18n/zh_CN/img/IMSProg_1.png)
 
-![CH341A EEPROM programmer](../docs/i18n/zh_CN/img/IMSProg.png)
+![CH341A EEPROM programmer](/docs/i18n/zh_CN/img/IMSProg.png)
 ## 编译项目
 ```
 git clone https://github.com/bigbigmdm/IMSProg.git && cd IMSProg
