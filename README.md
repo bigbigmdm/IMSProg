@@ -1,5 +1,7 @@
 ## IMSProg
 
+[English](README.md) | [简体中文](docs/i18n/zh_CN/README.md)
+
 <img align="right" src="img/mini_logo_IMSProg.svg">
 
 * [System software requirements](#system-software-requirements)

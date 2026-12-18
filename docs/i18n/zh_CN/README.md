@@ -34,9 +34,9 @@ IMSProg 是一组工具的集合：
 
 3. IMSProg_database_update —— 用外部 web 服务器更新芯片数据库。
 
-![CH341A EEPROM programmer](../img/IMSProg_1.png)
+![CH341A EEPROM programmer](../docs/i18n/zh_CN/img/IMSProg_1.png)
 
-![CH341A EEPROM programmer](../img/IMSProg.png)
+![CH341A EEPROM programmer](../docs/i18n/zh_CN/img/IMSProg.png)
 ## 编译项目
 ```
 git clone https://github.com/bigbigmdm/IMSProg.git && cd IMSProg
@@ -238,13 +238,13 @@ SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮�
   菜单项显示 SPI NOR 闪存芯片的 Serial Flash Discoverable Parameter（SFDP，
   串行闪存可发现参数）寄存器与状态寄存器。
 
-![SFDP](../img/sfdp_unblock_en.png)
+![SFDP](../docs/i18n/zh_CN/img/sfdp_unblock_en.png)
 
 如果 SPI NOR FLASH 芯片能正常检测但读不出（给出消息 `Error reading sector 0`），
 可以在 `Chip info`（芯片信息）窗口里把 `BP4` 与 `BP3` 位改为零并按
 `Write registers`（写寄存器）按钮。然后重复芯片读取操作。
 
-![SFDP](../img/sfdp_unblock_en2.png)
+![SFDP](../docs/i18n/zh_CN/img/sfdp_unblock_en2.png)
 
 如果 SPI NOR FLASH 芯片读取不可靠（每次校验和都不同），且芯片里有
 `Status Register 2`（状态寄存器 2），你可以把 `DRV0` 与 `DRV1` 位改为零并按
@@ -254,17 +254,17 @@ SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮�
 对于只有一个状态寄存器的 `25xxx`、`95xxx` 与 `45xxx` 系列芯片，`Chip info`
 窗口如下：
 
-![SFDP](../img/sr0_en.png)
+![SFDP](../docs/i18n/zh_CN/img/sr0_en.png)
 
 对于 `SPI NAND FLASH` 芯片，`Chip info` 窗口如下：
 
-![SFDP](../img/sr_nand_en.png)
+![SFDP](../docs/i18n/zh_CN/img/sr_nand_en.png)
 
 - `Main menu -> Chip -> Security Registers`（主菜单 -> 芯片 -> 安全寄存器）
   或 `<Ctrl+U>` 菜单项用于处理 `SPI NOR Flash` 与 `SPI NAND FLASH` 的安全
   寄存器数据。这个窗口允许从计算机读取、写入、擦除、保存与装载安全寄存器数据。
 
-![Security registers](../img/Security_registers_form.png)
+![Security registers](../docs/i18n/zh_CN/img/Security_registers_form.png)
 
 窗口底部的按钮（![Read](../img/read64.png)、![Erase](../img/erase64.png)、
 ![Write](../img/write64.png)、![Open](../img/open64.png)、
@@ -276,11 +276,11 @@ Information` 菜单项或 <Ctrl+P>，`Status register 1`（状态寄存器 1）�
 对于 NAND FLASH 芯片，你可以扫描坏块，使用 `Main Menu -> Chip -> Bad block
 management`（主菜单 -> 芯片 -> 坏块管理）或 `<Ctrl+B>` 键。
 
-![Bad block scan](../img/bbm_chip_scan_en.png)
+![Bad block scan](../docs/i18n/zh_CN/img/bbm_chip_scan_en.png)
 
 对于这些芯片，你也可以在这个菜单里更改擦除与写入参数。
 
-![Bad block scan](../img/bbm_settings_en.png)
+![Bad block scan](../docs/i18n/zh_CN/img/bbm_settings_en.png)
 
 > [!NOTE]
 > *在 IMSProg 的这个版本中，对 NAND Flash 芯片执行 `Verify`（校验）与
@@ -297,7 +297,7 @@ management`（主菜单 -> 芯片 -> 坏块管理）或 `<Ctrl+B>` 键。
 编辑器缓冲区。`[Ctrl+M]` 键用于比较上一次与倒数第二次芯片读取或文件打开操作的
 结果。
 
-![compare](../img/compare_files_en.png)
+![compare](../docs/i18n/zh_CN/img/compare_files_en.png)
 
 ### 编程器类型
 `Main menu -> Programmer`（主菜单 -> 编程器）菜单项用于更改编程器类型。
@@ -334,7 +334,7 @@ management`（主菜单 -> 芯片 -> 坏块管理）或 `<Ctrl+B>` 键。
 | Ctrl+Z | 撤消（Hex 编辑器）                            |
 ## 芯片数据库编辑器
 
-![Chip editor](../img/chip_editor_eng.png)
+![Chip editor](../docs/i18n/zh_CN/img/chip_editor_eng.png)
 
 芯片数据库编辑器 IMSProg_editor 是一个独立程序，可以从 `Development`（开发）
 菜单启动，也可以在 IMSProg 程序里点击 ![Edit](../img/chipEdit64.png) 启动。
