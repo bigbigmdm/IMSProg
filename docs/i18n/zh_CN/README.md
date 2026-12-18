@@ -1,8 +1,8 @@
 # IMSProg
 
-> 译自 [README.md](../README.md)｜基线 commit `75490bda`（2026-12-15）｜2026-12-15 译｜[索引与约定](INDEX.md)
+> 译自 [README.md](/README.md)｜基线 commit `75490bda`（2026-12-15）｜2026-12-15 译｜[索引与约定](INDEX.md)
 
-<img align="right" src="../img/mini_logo_IMSProg.svg">
+<img align="right" src="/img/mini_logo_IMSProg.svg">
 
 * [系统软件要求](#系统软件要求)
 * [使用方法](#使用方法)
@@ -20,7 +20,7 @@ rammer）——是一个使用 `CH341A programmer` 设备、`CH347T programmer` 
 
 | CH341A/B v1.2 | CH341A v1.7| CH347T v1.0| CH347T v1.1| FT232H v1.2|
 | :---:         | :---:      | :---:      | :---:      | :---:      |
-| ![CH341A black](../img/ch341_black150.png)  ![CH341A green](../img/ch341_green150.png) | ![CH341A green](../img/ch341v1_7.png) |![CH347T v1.0](../img/ch347_150.png) |![CH347T v1.1](../img/ch347_v1_1_150.png) |![CH347T v1.1](../img/ft232h_150.png) |
+| ![CH341A black](/img/ch341_black150.png)  ![CH341A green](/img/ch341_green150.png) | ![CH341A green](/img/ch341v1_7.png) |![CH347T v1.0](/img/ch347_150.png) |![CH347T v1.1](/img/ch347_v1_1_150.png) |![CH347T v1.1](/img/ft232h_150.png) |
 
 IMSProg 向 [QHexEdit2](https://github.com/Simsys/qhexedit2) hex 编辑器与
 [SNANDer 编程器](https://github.com/McMCCRU/SNANDer)致意。芯片数据库的格式基于
@@ -34,7 +34,7 @@ IMSProg 是一组工具的集合：
 
 3. IMSProg_database_update —— 用外部 web 服务器更新芯片数据库。
 
-![CH341A EEPROM programmer](../docs/i18n/zh_CN/img/IMSProg_1.png)
+![CH341A EEPROM programmer](/docs/i18n/zh_CN/img/IMSProg_1.png)
 
 ![CH341A EEPROM programmer](/docs/i18n/zh_CN/img/IMSProg.png)
 ## 编译项目
@@ -161,12 +161,12 @@ $ IMSProg
 >
 > *CH347T V1.1 —— 速度低于 CH347T V1.0 的设备。*
 
-![Adapter](img/93xxx_adapter.png)
+![Adapter](/img/93xxx_adapter.png)
 
 - 如果芯片的供电电压是 1.8 伏，它必须插入 `1.8 伏转接板`（1.8 volt adapter），
   转接板再插入所需的编程器插槽。
 
-![Adapter](../img/1_8_adapter.png)
+![Adapter](/img/1_8_adapter.png)
 
 - 把 CH341A 编程器插入计算机的 USB 插座并运行 `IMSProg`。
 - 只要基本操作（读取、检查与编程）没有在进行，你可以随时把编程设备（CH341A）
@@ -193,18 +193,18 @@ SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮�
 参数都会从芯片数据库自动加载。
 
 ### 文件操作
-- ![Save](../img/save64.png) 或 `<Ctrl+S>` 按钮用于把计算机缓冲区保存到文件。
+- ![Save](/img/save64.png) 或 `<Ctrl+S>` 按钮用于把计算机缓冲区保存到文件。
 
-- ![Open](../img/open64.png) 或 `<Ctrl+O>` 按钮用于把文件读入计算机缓冲区。
+- ![Open](/img/open64.png) 或 `<Ctrl+O>` 按钮用于把文件读入计算机缓冲区。
 
-- ![SavePart](../img/saveBlock64.png) 或 `<Ctrl+Shift-S>` 按钮用于把缓冲区
+- ![SavePart](/img/saveBlock64.png) 或 `<Ctrl+Shift-S>` 按钮用于把缓冲区
   的一部分保存到文件（必须输入该部分的起始地址与长度）。把二进制数据镜像
   拆分成多个部分时可以用这个操作。
 
-- ![LoadPart](../img/loadBlock64.png) 或 `<Ctrl+Shift-S>` 按钮用于把一个小
+- ![LoadPart](/img/loadBlock64.png) 或 `<Ctrl+Shift-S>` 按钮用于把一个小
   文件装载到缓冲区中的某个地址。缓冲区里该处的数据片段会被文件的新数据替换。
 
-- ![Edit](../img/chipEdit64.png) 或 `<Ctrl+Q>` 按钮用于调出芯片数据库编辑器。
+- ![Edit](/img/chipEdit64.png) 或 `<Ctrl+Q>` 按钮用于调出芯片数据库编辑器。
 
 - 菜单项 `File / Import from Intel HEX` 用于把 Intel HEX 文件存入计算机缓冲区。
 
@@ -212,17 +212,17 @@ SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮�
   保存为文件。
 
 ### 基本编程器操作
-- 按 `Read`（读取）或 ![Read](../img/read64.png) 或 `<Ctrl+R>`，把数据从芯片
+- 按 `Read`（读取）或 ![Read](/img/read64.png) 或 `<Ctrl+R>`，把数据从芯片
   读入计算机缓冲区。
 
-- 按 ![Write](../img/write64.png) 或 `<Ctrl+W>`，把数据从计算机缓冲区写入芯片。
+- 按 ![Write](/img/write64.png) 或 `<Ctrl+W>`，把数据从计算机缓冲区写入芯片。
 
-- 按 ![Erase](../img/erase64.png) 或 `<Ctrl+E>` 擦除芯片中的全部数据。
+- 按 ![Erase](/img/erase64.png) 或 `<Ctrl+E>` 擦除芯片中的全部数据。
 
 - 选择 `Main Menu -> Chip -> Check erase`（主菜单 -> 芯片 -> 检查擦除）或按
   `<Ctrl+J>`，可以检查芯片中的数据是否已被正确删除。
 
-- 按 ![Verify](../img/verify64.png) 或 `<Ctrl+T>` 按钮，比较芯片中的数据与
+- 按 ![Verify](/img/verify64.png) 或 `<Ctrl+T>` 按钮，比较芯片中的数据与
   计算机缓冲区中的数据。
 
 进度条显示读取、擦除与校验操作的进度。
@@ -230,7 +230,7 @@ SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮�
 - `Auto`（自动）按钮用于按顺序执行擦除、检查擦除、写入与校验操作。如果其中
   某个操作不需要，可以取消该操作对应的复选框。
 
-- ![Stop](../img/stop64.png) 或 `<Ctrl+I>` 键用于强制中断芯片的
+- ![Stop](/img/stop64.png) 或 `<Ctrl+I>` 键用于强制中断芯片的
   读/写/擦除/校验操作。
 
 - `i` 键显示连接到 CH341A 设备的芯片图像窗口。
@@ -238,13 +238,13 @@ SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮�
   菜单项显示 SPI NOR 闪存芯片的 Serial Flash Discoverable Parameter（SFDP，
   串行闪存可发现参数）寄存器与状态寄存器。
 
-![SFDP](../docs/i18n/zh_CN/img/sfdp_unblock_en.png)
+![SFDP](/docs/i18n/zh_CN/img/sfdp_unblock_en.png)
 
 如果 SPI NOR FLASH 芯片能正常检测但读不出（给出消息 `Error reading sector 0`），
 可以在 `Chip info`（芯片信息）窗口里把 `BP4` 与 `BP3` 位改为零并按
 `Write registers`（写寄存器）按钮。然后重复芯片读取操作。
 
-![SFDP](../docs/i18n/zh_CN/img/sfdp_unblock_en2.png)
+![SFDP](/docs/i18n/zh_CN/img/sfdp_unblock_en2.png)
 
 如果 SPI NOR FLASH 芯片读取不可靠（每次校验和都不同），且芯片里有
 `Status Register 2`（状态寄存器 2），你可以把 `DRV0` 与 `DRV1` 位改为零并按
@@ -254,21 +254,21 @@ SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮�
 对于只有一个状态寄存器的 `25xxx`、`95xxx` 与 `45xxx` 系列芯片，`Chip info`
 窗口如下：
 
-![SFDP](../docs/i18n/zh_CN/img/sr0_en.png)
+![SFDP](/docs/i18n/zh_CN/img/sr0_en.png)
 
 对于 `SPI NAND FLASH` 芯片，`Chip info` 窗口如下：
 
-![SFDP](../docs/i18n/zh_CN/img/sr_nand_en.png)
+![SFDP](/docs/i18n/zh_CN/img/sr_nand_en.png)
 
 - `Main menu -> Chip -> Security Registers`（主菜单 -> 芯片 -> 安全寄存器）
   或 `<Ctrl+U>` 菜单项用于处理 `SPI NOR Flash` 与 `SPI NAND FLASH` 的安全
   寄存器数据。这个窗口允许从计算机读取、写入、擦除、保存与装载安全寄存器数据。
 
-![Security registers](../docs/i18n/zh_CN/img/Security_registers_form.png)
+![Security registers](/docs/i18n/zh_CN/img/Security_registers_form.png)
 
-窗口底部的按钮（![Read](../img/read64.png)、![Erase](../img/erase64.png)、
-![Write](../img/write64.png)、![Open](../img/open64.png)、
-![Save](../img/save64.png)）与主窗口顶部的按钮功能类似。`Security register
+窗口底部的按钮（![Read](/img/read64.png)、![Erase](/img/erase64.png)、
+![Write](/img/write64.png)、![Open](/img/open64.png)、
+![Save](/img/save64.png)）与主窗口顶部的按钮功能类似。`Security register
 number:`（安全寄存器编号）下拉菜单允许你为当前芯片选择一个有效寄存器进行操作。
 安全寄存器可以被永久锁定写入。想知道这一点，请看 `Main Menu -> Chip -> Chip
 Information` 菜单项或 <Ctrl+P>，`Status register 1`（状态寄存器 1）中的
@@ -276,11 +276,11 @@ Information` 菜单项或 <Ctrl+P>，`Status register 1`（状态寄存器 1）�
 对于 NAND FLASH 芯片，你可以扫描坏块，使用 `Main Menu -> Chip -> Bad block
 management`（主菜单 -> 芯片 -> 坏块管理）或 `<Ctrl+B>` 键。
 
-![Bad block scan](../docs/i18n/zh_CN/img/bbm_chip_scan_en.png)
+![Bad block scan](/docs/i18n/zh_CN/img/bbm_chip_scan_en.png)
 
 对于这些芯片，你也可以在这个菜单里更改擦除与写入参数。
 
-![Bad block scan](../docs/i18n/zh_CN/img/bbm_settings_en.png)
+![Bad block scan](/docs/i18n/zh_CN/img/bbm_settings_en.png)
 
 > [!NOTE]
 > *在 IMSProg 的这个版本中，对 NAND Flash 芯片执行 `Verify`（校验）与
@@ -290,14 +290,14 @@ management`（主菜单 -> 芯片 -> 坏块管理）或 `<Ctrl+B>` 键。
 ### 缓冲区（Hex 编辑器）操作
 十六进制芯片编辑器（屏幕右侧）用于显示与修改缓冲区数据。
 
-它包含以下控件：![Undo](../img/undo64.png) 撤消、![Redo](../img/redo64.png)
-重做，以及 ![Search](../img/hexsearch64.png) 查找/替换。`[Ctrl+A]` 键用于
+它包含以下控件：![Undo](/img/undo64.png) 撤消、![Redo](/img/redo64.png)
+重做，以及 ![Search](/img/hexsearch64.png) 查找/替换。`[Ctrl+A]` 键用于
 更新 CRC24 校验和。`[Ctrl+G]` 键用于把光标移到输入的地址。`[Ctrl+L]` 键用于
 用特殊的测试阵列填充 hex 编辑器缓冲区。`[Ctrl+K]` 键用于用用户代码填充 hex
 编辑器缓冲区。`[Ctrl+M]` 键用于比较上一次与倒数第二次芯片读取或文件打开操作的
 结果。
 
-![compare](../docs/i18n/zh_CN/img/compare_files_en.png)
+![compare](/docs/i18n/zh_CN/img/compare_files_en.png)
 
 ### 编程器类型
 `Main menu -> Programmer`（主菜单 -> 编程器）菜单项用于更改编程器类型。
@@ -334,37 +334,37 @@ management`（主菜单 -> 芯片 -> 坏块管理）或 `<Ctrl+B>` 键。
 | Ctrl+Z | 撤消（Hex 编辑器）                            |
 ## 芯片数据库编辑器
 
-![Chip editor](../docs/i18n/zh_CN/img/chip_editor_eng.png)
+![Chip editor](/docs/i18n/zh_CN/img/chip_editor_eng.png)
 
 芯片数据库编辑器 IMSProg_editor 是一个独立程序，可以从 `Development`（开发）
-菜单启动，也可以在 IMSProg 程序里点击 ![Edit](../img/chipEdit64.png) 启动。
+菜单启动，也可以在 IMSProg 程序里点击 ![Edit](/img/chipEdit64.png) 启动。
 
 编辑器里的全部操作只有在装载了 .Dat 扩展名的芯片数据库文件之后才会可用。
 
 菜单 `File`（文件）。
 
-- `Open`（打开）或 `[Ctrl+O]` 或 ![open](../img/open.png) 用于装载数据文件。
-- `Save`（保存）或 `[Ctrl+S]` 或 ![save](../img/save.png) 把芯片参数表保存到
+- `Open`（打开）或 `[Ctrl+O]` 或 ![open](/img/open.png) 用于装载数据文件。
+- `Save`（保存）或 `[Ctrl+S]` 或 ![save](/img/save.png) 把芯片参数表保存到
   数据库文件。
-- `Exit`（退出）或 `[Ctrl+X]` 或 ![exit](../img/exit.png) —— 退出编辑器。
+- `Exit`（退出）或 `[Ctrl+X]` 或 ![exit](/img/exit.png) —— 退出编辑器。
 - `Export to CSV format`（导出为 CSV 格式）或 `[Ctrl+X]` 或
   ![export](../img/tocsv.png) 用于把芯片数据以 CSV 格式导出，供电子表格软件
   进一步处理——LibreOffice Calc、OpenOffice Calc、Google Tables 等。
 - `Import from CSV file`（从 CSV 文件导入）或 `[Ctrl+Shift+X]` 或
-  ![import](../img/import.png) —— 装载一个 CSV 格式的表，并把其中的数据添加到
+  ![import](/img/import.png) —— 装载一个 CSV 格式的表，并把其中的数据添加到
   表中已有数据上。
 
 菜单 `Edit`（编辑）。
 
-- `Delete Rows`（删除行）或 `Del` 或 ![delete](../img/del.png) —— 删除一行
+- `Delete Rows`（删除行）或 `Del` 或 ![delete](/img/del.png) —— 删除一行
   或多行。
-- `Add Row`（添加行）或 `Ins` 或 ![add](../img/plus.png) —— 在选定行下方添加
+- `Add Row`（添加行）或 `Ins` 或 ![add](/img/plus.png) —— 在选定行下方添加
   一行，并把选定行的全部数据复制到新行。
-- `Move Up`（上移）或 `[Ctrl+Up]` 或 ![up](../img/undo.png) —— 把选定行上移。
-- `Move Down`（下移）或 `[Ctrl+Down]` 或 ![down](../img/redo.png) —— 把选定行
+- `Move Up`（上移）或 `[Ctrl+Up]` 或 ![up](/img/undo.png) —— 把选定行上移。
+- `Move Down`（下移）或 `[Ctrl+Down]` 或 ![down](/img/redo.png) —— 把选定行
   下移。
 - `Import selected rows to CSV format`（将选定行导入为 CSV 格式）或
-  ![import](../img/import.png) —— 把选定行保存到 CSV 文件。
+  ![import](/img/import.png) —— 把选定行保存到 CSV 文件。
 
 芯片数据库文件的最新版本可以在本页面以 .Dat 与 .csv 两种格式下载。
 
