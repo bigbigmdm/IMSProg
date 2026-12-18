@@ -182,7 +182,7 @@ $ IMSProg
 使用 `25xxx` 系列 SPI NOR FLASH 芯片（菜单项 `type` -> `SPI_FLASH`）、
 SPI NAND FLASH 芯片（菜单项 `type` -> `SPI_NAND`）或 `AT45DBxx` 系列
 SPI FLASH（菜单项 `type` -> `45_EEPROM`）时，`Detect`（检测）按钮可用。
-按下 `Detect` 按钮或 ![Detect](../img/test64.png) 或 `<Ctrl+D>` 时，会从芯片
+按下 `Detect` 按钮或 ![Detect](/img/test64.png) 或 `<Ctrl+D>` 时，会从芯片
 读取 JEDEC 信息，并从芯片数据库加载该芯片的全部参数。任何参数（`size`（大小）、
 `page size`（页大小）、`block size`（块大小）、`VCC voltage`（VCC 电压）
 与 `4-bit address length`（4 位地址长度））都可以手动更改。你可以手动输入
@@ -348,7 +348,7 @@ management`（主菜单 -> 芯片 -> 坏块管理）或 `<Ctrl+B>` 键。
   数据库文件。
 - `Exit`（退出）或 `[Ctrl+X]` 或 ![exit](/img/exit.png) —— 退出编辑器。
 - `Export to CSV format`（导出为 CSV 格式）或 `[Ctrl+X]` 或
-  ![export](../img/tocsv.png) 用于把芯片数据以 CSV 格式导出，供电子表格软件
+  ![export](/img/tocsv.png) 用于把芯片数据以 CSV 格式导出，供电子表格软件
   进一步处理——LibreOffice Calc、OpenOffice Calc、Google Tables 等。
 - `Import from CSV file`（从 CSV 文件导入）或 `[Ctrl+Shift+X]` 或
   ![import](/img/import.png) —— 装载一个 CSV 格式的表，并把其中的数据添加到
