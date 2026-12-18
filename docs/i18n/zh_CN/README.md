@@ -161,7 +161,7 @@ $ IMSProg
 >
 > *CH347T V1.1 —— 速度低于 CH347T V1.0 的设备。*
 
-![Adapter](../img/93xxx_adapter.png)
+![Adapter](img/93xxx_adapter.png)
 
 - 如果芯片的供电电压是 1.8 伏，它必须插入 `1.8 伏转接板`（1.8 volt adapter），
   转接板再插入所需的编程器插槽。
