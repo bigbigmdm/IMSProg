@@ -128,9 +128,7 @@ sudo zypper install libftdi1-devel
 xcode-select --install
 ```
 
-установите необходимые пакеты
-
-через brew:
+установите необходимые пакеты через brew:
 
 ```
 brew install qt@6 libusb cmake pkgconf libftdi
@@ -365,7 +363,7 @@ CRC24. Клавиша `[Ctrl+G]` используется для перемещ�
 
 ## Редактор базы данных микросхем
 
-![Chip editor](/img/chip_editor_eng.png)
+![Chip editor](img/chip_editor_eng.png)
 
 Редактор базы микросхем — IMSProg_editor — это отдельная программа, которую 
 можно запустить из меню `Разработка` или из программы IMSProg, нажав на 
@@ -410,7 +408,7 @@ CRC24. Клавиша `[Ctrl+G]` используется для перемещ�
 копируется в папку ~/.local/share/imsprog. Затем программа отображает количество
  микросхем в базе данных до и после обновления.
 
-## List of supported chips
+## Список поддерживаемых микросхем
 
 ### I2C EEPROM
 24C01, 24C02, 24C04, 24C08, 24C16, 24C32, 24C64, 24C128, 24C256, 24C512,
