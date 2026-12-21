@@ -332,34 +332,34 @@ CRC24. Клавиша `[Ctrl+G]` используется для перемещ�
 
 ### List of hotkeys:
 
-| Hotkey |       Function                                |
-| :---   |       :---                                    |
-| Ctrl+A | Checksum calculate                            |
-| Ctrl+B | Bad block management for NAND chips           |
-| Ctrl+C | Copy selected bytes (Hex editor)              |
-| Ctrl+D | Detect chip                                   |
-| Ctrl+E | Erase chip                                    |
-| Ctrl+F | Find/Replace (Hex editor)                     |
-| Ctrl+G | Goto address (Hex editor)                     |
-| Chrl+H | About IMSProg                                 |
-| Ctrl+I | Force stop chip operation                     |
-| Ctrl+J | Check erase chip                              |
-| Ctrl+K | Fill the user code (Hex editor)               |
-| Ctrl+L | Fill the test array (Hex editor)              |
-| Ctrl+M | Compare files (Hex editor)                    |
-| Ctrl+N | Edit chip database                            |
-| Ctrl+O | Open file                                     |
-| Ctrl+P | Chip info (SFDP + status registers)           |
-| Ctrl+Q | Exit                                          |
-| Ctrl+R | Read chip                                     |
-| Ctrl+S | Save file                                     |
-| Ctrl+T | Verify chip                                   |
-| Ctrl+U | Security registers                            |
-| Ctrl+V | Paste selected bytes (Hex editor)             |
-| Ctrl+W | Write chip                                    |
-| Ctrl+X | Exit                                          |
-| Ctrl+Y | Redo (Hex editor)                             |
-| Ctrl+Z | Undo (Hex editor)                             |
+| Hotkey |       Function                                            |
+| :---   |       :---                                                |
+| Ctrl+A | Вычисление контрольной суммы (шестнадцатеричный редактор) |
+| Ctrl+B | Управление поврежденными блоками для микросхем NAND       |
+| Ctrl+C | Копировать выделенные байты (шестнадцатеричный редактор)  |
+| Ctrl+D | Определить микросхему                                     |
+| Ctrl+E | Стереть микросхему                                        |
+| Ctrl+F | Найти/заменить (шестнадцатеричный редактор)               |
+| Ctrl+G | Перейти по адресу (шестнадцатеричный редактор)            |
+| Chrl+H | О IMSProg                                                 |
+| Ctrl+I | Принудительная остановка операций с микросхемой           |
+| Ctrl+J | Проверка стирания микросхемы                              |
+| Ctrl+K | Заполнить кодом (шестнадцатеричный редактор)              |
+| Ctrl+L | Заполнить тестовым массивом (шестнадцатеричный редактор)  |
+| Ctrl+M | Сравнить файлы (шестнадцатеричный редактор)               |
+| Ctrl+N | Редактировать базу данных микросхем                       |
+| Ctrl+O | Открыть файл                                              |
+| Ctrl+P | Информация о микросхеме (SFDP + регистры статуса)         |
+| Ctrl+Q | Выход                                                     |
+| Ctrl+R | Считать микросхему                                        |
+| Ctrl+S | Сохранить файл                                            |
+| Ctrl+T | Проверить микросхему                                      |
+| Ctrl+U | Работа с регистрами безопасности                          |
+| Ctrl+V | Вставить выделенные байты (шестнадцатеричный редактор)    |
+| Ctrl+W | Записать микросхему                                       |
+| Ctrl+X | Выход                                                     |
+| Ctrl+Y | Повторить операцию (шестнадцатеричный редактор)           |
+| Ctrl+Z | Отменить операцию (шестнадцатеричный редактор)            |
 
 ## Редактор базы данных микросхем
 
