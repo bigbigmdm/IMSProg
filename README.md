@@ -1,6 +1,6 @@
 ## IMSProg
 
-[English](README.md) | [简体中文](docs/i18n/zh_CN/README.md)
+[English](README.md) | [简体中文](docs/i18n/zh_CN/README.md)| [Русский](docs/i18n/ru_RU/README.md)
 
 <img align="right" src="img/mini_logo_IMSProg.svg">
 
