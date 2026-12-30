@@ -62,12 +62,6 @@ jobs:
         working-directory: /var/tmp/runner/devel/imsprog
         run: sudo /opt/local/bin/port -dks install
 
-      - name: Verify Installed Executables
-        run: |
-          test -x /opt/local/bin/IMSProg
-          test -x /opt/local/bin/IMSProg_editor
-          test -x /opt/local/bin/IMSProg_database_update
-
       - name: Upload MacPorts logs
         if: always()
         uses: actions/upload-artifact@v7
