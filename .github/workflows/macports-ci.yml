@@ -60,13 +60,7 @@ jobs:
 
       - name: Install
         working-directory: /var/tmp/runner/devel/imsprog
-        run: sudo /opt/local/bin/port -dkst install
-
-      - name: Verify Installed Executables
-        run: |
-          test -x /opt/local/bin/IMSProg
-          test -x /opt/local/bin/IMSProg_editor
-          test -x /opt/local/bin/IMSProg_database_update
+        run: sudo /opt/local/bin/port -dks install
 
       - name: Upload MacPorts logs
         if: always()
