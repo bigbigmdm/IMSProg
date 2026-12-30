@@ -60,7 +60,7 @@ jobs:
 
       - name: Install
         working-directory: /var/tmp/runner/devel/imsprog
-        run: sudo /opt/local/bin/port -dkst install
+        run: sudo /opt/local/bin/port -dks install
 
       - name: Verify Installed Executables
         run: |
