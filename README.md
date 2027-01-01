@@ -745,6 +745,12 @@ sudo port selfupdate
 sudo port install imsprog
 ```
 
+- Install IMSProg on Windows using WinGet
+
+  ```powershell
+  winget install Anime4000.IMSProg
+  ```
+
 <a href="https://repology.org/project/imsprog/versions">
     <img src="https://repology.org/badge/vertical-allrepos/imsprog.svg" alt="Packaging status" align="right">
 </a>
