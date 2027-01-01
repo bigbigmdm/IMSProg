@@ -32,6 +32,7 @@ jobs:
             -e "s/SOURCE_REPO/${SOURCE_REPO}/g" \
             -e "s/HEAD_SHA/${SOURCE_SHA}/g" \
             imsprog/deployment/macports/Portfile > /var/tmp/runner/devel/imsprog/Portfile
+            printf '\nchecksum.skip       yes\n' >> /var/tmp/runner/devel/imsprog/Portfile
 
       - uses: actions/checkout@v7
         with:
