@@ -14,5 +14,5 @@ cask "imsprog" do
   app "IMSProg_editor.app"
   app "IMSProg_database_update.app"
 
-  zap :not_required
+  zap trash: "~/Library/Application Support/imsprog/"
 end
